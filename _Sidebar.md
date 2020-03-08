@@ -1,3 +1,3 @@
 [[Home|Home]]
- * [[Release Preparation|Prepare-a-release]]
+ * [[Release Preparation|release-preparation]]
    * [[Checklist for releases|Checklist-for-releases]]
