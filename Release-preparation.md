@@ -37,3 +37,4 @@ Due to the fact, that keys on CI and on Google Play are different, there is no c
 
 ## Checklist for releases:
 
+A comprehensive checklist for releases can be found [here](https://github.com/cgeo/WhereYouGo/wiki/Checklist-for-releases)
