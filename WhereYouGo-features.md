@@ -1,4 +1,4 @@
-# WhereYouGo features
+# WhereYouGo features - Infos for cartridge owners
 
 The Whereigo website [Whereigo.com](https://www.wherigo.com) defines a general method [tutorial](
 https://www.wherigo.com/tutorial/index.aspx) to create a Cartridge for Wherigos. 
