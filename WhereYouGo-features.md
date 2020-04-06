@@ -5,6 +5,7 @@ https://www.wherigo.com/tutorial/index.aspx) to create a Cartridge for Wherigos.
 
 The first implementations for playing Whereigo were available on Garmin GPS devices. In the last years several applications for different device classes have been developed. One of them is WhereYouGo for Android. 
 In the meantime there are a number of features that have been implemented by these applications.
+
 This page is intended to show the implemented features in WhereYouGo as well as to be a platform to prepare new features.
 
 ## Current features
