@@ -52,5 +52,28 @@ The deletion of the `l10n_master` branch can be done easily during merge via the
 
 ## How to setup Crowdin integration
 
+This chapter provides a short description of how the integration between Github and Crowdin was configured for this project:
 
+Prerequisites:
+- Access to a suitable Github user which will later be used to read/write to the Github repository. Ideally this should be a dedicated account for such purposes. (here: `cgeo-ci-bot`)
+- Access to a Crowdin account, which has owner privileges on the Crowin project (here: `Lineflyer`)
+
+Actions on Github:
+- In order to start the integration the Github user needs to have owner privileges on the repository. Crowdin will only allow setting up an integration for the repository owner. Therefore `cgeo-ci-bot` needs to be declared as member of the c:geo organization temporarily until the setup is completed. 
+- An access token for the user `cgeo-ci-bit` has to be generated in the Github user settings. This will be used on Crowdin to establish the communication link.
+
+Actions on Crowdin:
+- The integration can be set up in Project Settings - Integrations on Crowdin. Select the option to use an access token and provide the user access token derived for `cgeo-ci-bot`.
+- Choose the `cgeo/WhereYouGo` repository and select the branch `master` for integration
+- Configure source file patterns
+- Configure ignore patterns
+- Configure destination file patterns using the `%two-letters-code%` placeholder to separate the languages onto the directories and the placeholder `%original-file-name%`. Remark: For support of certain language codes and dialects (e.g. Portuguese and Brazilian) a language mapping needs to be configured on Crowdin during this step to map the `%two-letters-code%` of a specific language to a custom code as expected by Github/Android.
+- Configure XML settings to translate content, but not translate attributes and not use content segmentation.
+- Define the desired push period under advanced settings
+- Save and finalize the configuration
+- Crowdin will automatically commit the needed `config.yml` to the repository and start synchronizing
+
+Final steps:
+- Check that `l10n_master` branch, the commits and the pull request are created as soon as there are new (proofread) translations on Crowdin
+- After the integration setup has been completed `cgeo-ci-bot` has to be again converted to an outside collaborator to remove the admin privileges on Github.
 
