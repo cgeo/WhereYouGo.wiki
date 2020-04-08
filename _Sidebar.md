@@ -1,5 +1,5 @@
 [[Home|Home]]
  * [[WhereYouGo-features - for cartridge owner|WhereYouGo-features]]
- * [[Translation workflow|Crowdin-workflow-for-translation]]
+ * [[Translation workflow|Translation-workflow]]
  * [[Release Preparation|release-preparation]]
    * [[Checklist for releases|Checklist-for-releases]]
