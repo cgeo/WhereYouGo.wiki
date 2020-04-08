@@ -25,6 +25,7 @@ Contributors can create an account on Crowdin (free of charge) or authorize with
 |Owner|Owners have full control of the Crowdin project. They can administrate all settings, provide translations, set proofreadings for all languages.|Can be assigned/invited by other owners.|
 
 **Important:**
+
 As only proofread translations will be contained in the sync workflow from Crowdin (project setting) this is the quality gate for incoming translations into the project. Therefore proofreaders should be carefully selected.
 
 ## Sync Workflow
@@ -48,5 +49,8 @@ The pull request needs to be reviewed and merged manually by a member of the tea
 
 After merging the changes of `l10n_master` into `master` the `l10n_master` branch needs to be deleted, to allow Crowdin to recreate it on the next push event based on current state of `master` and base the commits against the most current state (including the already merged translations). 
 The deletion of the `l10n_master` branch can be done easily during merge via the Github UI directly after merging the pull request (a delete button is shown). 
+
+## How to setup Crowdin integration
+
 
 
