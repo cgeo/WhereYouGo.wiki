@@ -52,7 +52,7 @@ The deletion of the `l10n_master` branch can be done easily during merge via the
 
 ## How to setup Crowdin integration
 
-This chapter provides a short description of how the integration between Github and Crowdin was configured for this project:
+This chapter provides a short description of how the integration between Github and Crowdin was configured for this project for future reference. Individual members/contributors do **not** need to establish such integration individually.
 
 Prerequisites:
 - Access to a suitable Github user which will later be used to read/write to the Github repository. Ideally this should be a dedicated account for such purposes. (here: `cgeo-ci-bot`)
