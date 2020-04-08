@@ -41,7 +41,7 @@ The according configuration is stored in `config.yml` in the root directory of t
 
 ### New translations from Crowdin
 
-Crowdin will push all new proofread translation to the branch `l10n_master` of the cgeo/WhereYouGo repository once every 24 hours (configurable in the Crowdin project settings). Individual commist will be created by Crowdin for each file and language changed. Additionally a pull request will be automatically created to merge `l10n_master` into `master`. Subsequent translations coming in at a later point of time will be added to `l10n_master` and therefore also added to the existing open pull request.
+Crowdin will push all new proofread translation to the branch `l10n_master` of the cgeo/WhereYouGo repository once every 24 hours (configurable in the Crowdin project settings). Individual commits will be created by Crowdin for each file and language changed. Additionally a pull request will be automatically created to merge `l10n_master` into `master`. Subsequent translations coming in at a later point of time will be added to `l10n_master` and therefore also added to the existing open pull request.
 
 The pull request needs to be reviewed and merged manually by a member of the team. In order to minimize the amount of commits on our `master` branch, the pull request should be squashed during merge (Github UI function).
 
