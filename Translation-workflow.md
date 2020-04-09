@@ -65,9 +65,9 @@ Actions on Github:
 Actions on Crowdin:
 - The integration can be set up in Project Settings - Integrations on Crowdin. Select the option to use an access token and provide the user access token derived for `cgeo-ci-bot`.
 - Choose the `cgeo/WhereYouGo` repository and select the branch `master` for integration
-- Configure source file patterns
-- Configure ignore patterns
-- Configure destination file patterns using the `%two-letters-code%` placeholder to separate the languages onto the directories and the placeholder `%original-file-name%`. Remark: For support of certain language codes and dialects (e.g. Portuguese and Brazilian) a language mapping needs to be configured on Crowdin during this step to map the `%two-letters-code%` of a specific language to a custom code as expected by Github/Android.
+- Configure source file patterns (the details can be found in file `crowdin.yml` which is created based on this input)
+- Configure ignore patterns (the details can be found in file `crowdin.yml` which is created based on this input)
+- Configure destination file patterns (the details can be found in file `crowdin.yml` which is created based on this input) using the `%two-letters-code%` placeholder to separate the languages onto the directories and the placeholder `%original-file-name%`. Remark: For support of certain language codes and dialects (e.g. Portuguese and Brazilian) a language mapping needs to be configured on Crowdin during this step to map the `%two-letters-code%` of a specific language to a custom code as expected by Github/Android.
 - Configure XML settings to translate content, but not translate attributes and not use content segmentation.
 - Define the desired push period under advanced settings
 - Save and finalize the configuration
