@@ -3,3 +3,4 @@
  * [[Translation workflow|Translation-workflow]]
  * [[Release Preparation|release-preparation]]
    * [[Checklist for releases|Checklist-for-releases]]
+   * [[Triggering update on F-Droid|Triggering-update-on-F-Droid]]
